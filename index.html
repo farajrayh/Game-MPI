@@ -114,6 +114,15 @@ u{text-decoration:none;color:#1d7fd1;font-weight:900}
 #da.p0 button{background:#2ec4b6;color:#fff;box-shadow:0 5px 0 #198a80}#da.p1 button{background:#ffb703;box-shadow:0 5px 0 #c98600}
 .bzb{bottom:30px;width:640px;height:230px;font-size:56px;border-radius:40px;z-index:5}.bzb small{display:block;font-size:26px}.bzb.lk{opacity:.35;filter:grayscale(.8)}
 #bz0{left:40px;background:#2ec4b6;color:#fff;box-shadow:0 10px 0 #198a80}#bz1{right:40px;background:#ffb703;box-shadow:0 10px 0 #c98600}
+/* story time quiz */
+#sts{left:100px;top:108px;width:1400px;height:44px;line-height:44px;font-size:28px;z-index:3}
+#std{left:0;top:158px;width:1600px;display:flex;gap:14px;justify-content:center;z-index:3}#std i{width:28px;height:28px;border-radius:50%;background:#fff9;border:3px solid #1b2a41;cursor:pointer}#std i.f{background:#ffb703}#std i.c{outline:4px solid #1d7fd1;background:#fff}
+#stwrap{left:80px;top:210px;width:1440px;height:620px;display:flex;gap:36px;align-items:center;justify-content:center}
+#stpic{width:560px;height:560px;flex:none;background:#fff;border:8px solid #ffb703;border-radius:28px;box-shadow:0 8px 0 #c98600;overflow:hidden;cursor:pointer;display:flex;align-items:center;justify-content:center}#stpic img{width:100%;height:100%;object-fit:cover;display:block}
+#str{flex:1;display:flex;flex-direction:column;gap:20px;align-items:stretch}
+#stq{font-size:38px;line-height:1.25;padding:22px 26px;background:#fffe;border:5px solid #1d7fd1;border-radius:22px;text-align:center}
+#sto{display:flex;flex-direction:column;gap:16px}#sto .opt{width:100%;font-size:34px;padding:18px 26px;text-align:center}
+#stbar{display:flex;gap:16px;justify-content:center;align-items:center}#stfb{flex:1;font-size:28px;padding:8px 18px;min-height:52px}
 </style></head><body>
 <div id="S">
 <div id="hud"><select id="pl"></select><button id="sw">👯 Swap: Thea ↔ Rhaegar</button><div id="sc"><i class="sx"></i><b id="sn">0</b></div><div id="jp"></div><button id="st"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>Settings</button></div>
@@ -132,6 +141,7 @@ u{text-decoration:none;color:#1d7fd1;font-weight:900}
 <section class="v pk" id="v_hall"><div id="lb"></div><button id="rs">Teacher: Reset All Stars</button><div id="dvp"><img class="dev" src="./dev_profile.jpeg" alt="dev_profile.jpeg" onerror="ph(this)"><h2>Faraj Rizki Rayhanabil, S.Pd.</h2><p>Sekolah Cibubur Indonesia</p></div></section>
 
 <section class="v pk" id="v_speak"><div class="bar2" id="spt"></div><div id="spi"></div><div id="sl"></div><div id="sp"></div><div class="bar2" id="sm"></div><div id="sbt" hidden><button id="mic" class="lm">🎤 Hold / Tap to Speak</button><button id="tck">⭐ Teacher Check (+10)</button></div><button id="spn" hidden>Next Sentence</button></section>
+<section class="v pk" id="v_story"><div class="bar2" id="sts"></div><div id="std"></div><div id="stwrap"><div id="stpic"></div><div id="str"><div id="stq"></div><div id="sto"></div><div id="stbar"><button class="lm" id="stlr">🔊 Listen</button><div class="bar2" id="stfb"></div></div></div></div></section>
 <section class="v gm" id="v_duel"><div id="dh"><span class="bar2" id="dr"></span><span class="bar2" id="dc"></span></div><div id="tug"><i id="tl"></i><i id="tr"></i></div><b id="ts0"></b><b id="ts1"></b><div class="bar2" id="dp"></div><button class="lm" id="drp">🔊 Replay Audio</button><div class="bar2" id="dm"></div><div id="da"></div><button class="bzb" id="bz0">🔔 THEA BUZZ!<small>key A</small></button><button class="bzb" id="bz1">🔔 RHAEGAR BUZZ!<small>key L</small></button></section>
 <div id="stm" hidden><div id="stp"><h2>Settings</h2>
 <div class="sr"><label>Screen Brightness</label><div class="sl" id="s1"><i></i><b></b></div><em></em></div>
@@ -170,7 +180,7 @@ function anim(fn){let id,l=performance.now();const f=t=>{fn(Math.min(.05,(t-l)/1
 function star(n){P().s+=n;save();hud();const e=document.createElement('div');e.className='pop';e.textContent='+'+n+' Stars';S.append(e);setTimeout(()=>e.remove(),1200)}
 function once(k,n){if(!P().d[k]){P().d[k]=1;star(n);return 1}}
 /* ---------- modules in the 3 JP order ---------- */
-const V=[['sort','8-Round Grammar Sorter',1],['check','Action Word Detective',1],['speak','Speak & Sentence Builder',1],['catch','Grammar Catcher',2],['motion','Co-op Motion Arena',2],['quest','EOS 1 Knowledge Quest',3],['duel','1v1 Buzz-In Showdown',3],['hall','Star Hall',4]];
+const V=[['sort','8-Round Grammar Sorter',1],['check','Action Word Detective',1],['speak','Speak & Sentence Builder',1],['story','Story Time Quiz',1],['catch','Grammar Catcher',2],['motion','Co-op Motion Arena',2],['quest','EOS 1 Knowledge Quest',3],['duel','1v1 Buzz-In Showdown',3],['hall','Star Hall',4]];
 const JPS=['JP 1: Grammar & Words','JP 2: Catch & Shoot','JP 3: Quest & Duel','Star Hall'];
 function fin(id){(DB.cur=='Thea'||DB.cur=='Rhaegar'?['Thea','Rhaegar']:[DB.cur]).forEach(n=>DB.p[n].d['v_'+id]=1);save();hud();sfx('win');const n=V[V.findIndex(v=>v[0]==id)+1];if(n){$('#nxt').onclick=()=>show(n[0]);$('#nxt').hidden=false}}
 function hud(){$('#sn').textContent=P().s;const w=$('#sw');w.style.background=DB.cur=='Thea'?'#2ec4b6':DB.cur=='Rhaegar'?'#ffb703':'';w.style.color=DB.cur=='Thea'?'#fff':'';$('#pl').value=DB.cur;$$('#sub button').forEach(b=>b.classList.toggle('dn',!!P().d['v_'+b.dataset.v]))}
@@ -304,18 +314,44 @@ const MQ=[["___ is a big drum.","This","These",0],["___ are my skates.","This","
    if(ready&&!busy&&vd.readyState>=2){busy=1;HANDS.send({image:vd}).then(()=>{fails=0}).catch(()=>{if(++fails>30&&!dead)touch('Hand tracking stopped - use Touch Zones')}).then(()=>{busy=0})}});
   skUp();set();startCam()}})();
 /* ---------- JP3: knowledge quest (question above, answers below) ---------- */
-const ST=['Stage 1: Picture & Vocabulary [Q1\u201310]','Stage 2: Grammar & Pronouns [Q11\u201320]','Stage 3: Sentences & Punctuation Boss [Q21\u201330]'];
+const ST=['Stage 1: Picture & Vocabulary [Q1\u201310]','Stage 2: Grammar & Pronouns [Q11\u201320]','Stage 3: Sentences & Punctuation Boss [Q21\u201330]','Stage 4: Bonus Picture Words [Q31\u201337]'];
 const QZ=[["Tap the picture: KITE",["item_kite.png","item_ball.png","item_book.png"],1],["Tap the picture: BOOK",["item_book.png","item_drums.png","item_bike.png"],1],["I am round. You kick me in a game. What am I?",["a ball","a book","a kite"]],["Tap the picture: SKATES",["item_skates.png","item_trampoline.png","item_kite.png"],1],["Tap the picture: BIKE",["item_bike.png","item_boardgame.png","item_ball.png"],1],["Tap the picture: DRUMS",["item_drums.png","item_book.png","item_sandwich.png"],1],["Tap the picture: TRAMPOLINE",["item_trampoline.png","item_boardgame.png","item_drums.png"],1],["Tap the picture: BOARD GAME",["item_boardgame.png","item_book.png","item_kite.png"],1],["Tap the picture: SANDWICH",["item_sandwich.png","item_skates.png","item_bike.png"],1],["Zac likes seeing dinosaur bones. Where does he go?",["the museum","the library","the supermarket"]],
 ["Nadia wears a yellow dress. ___ is a princess.",["She","He","It"]],["Rafi rides his blue bike. ___ is very fast.",["He","She","We"]],["Look at the white rabbit! ___ can hop.",["It","He","They"]],["My father and I climb the hill. ___ are strong.",["We","They","It"]],["Dina and Tara play chess. ___ are clever.",["They","We","He"]],["___ these your new blue skates?",["Are","Is","Does"]],["___ this your red diamond kite?",["Is","Are","Do"]],["Does your brother ___ a skateboard?",["have","has","having"]],["My sister ___ a pink book.",["has","have","are"]],["Can an elephant fly in the sky?",["No, it can't.","Yes, it can.","Yes, they do."]],
-["Which sentence has the RIGHT capital letters and full stop?",["Every Friday, Sara rides her bike.","every friday, sara rides her bike","Every friday Sara rides her bike."]],["Which sentence is written correctly?",["My friends and I eat ice cream.","my friends and i eat ice cream.","My friends and I eat ice cream"]],["We read many quiet storybooks at ___.",["the library","the swimming pool","the toy shop"]],["Which sentence is correct?",["Does she have a kite?","does she has a kite?","Does she has a kite?"]],["Which sentence asks a question correctly?",["Do you like ice cream?","Do you like ice cream.","do you like ice cream"]],["Which NAME needs a capital letter? Today, my friend sam plays.",["sam","friend","plays"]],["Which sentence is TRUE?",["A goldfish can swim.","A goldfish can fly.","A goldfish can climb trees."]],["Which sentence is correct?",["These are my new books.","This are my new books.","These is my new books."]],["I have big strong back legs and a pouch. I can hop. What am I?",["a kangaroo","a goldfish","an eagle"]],["BOSS: Which sentence is perfect?",["Every Friday, my friends and I eat ice cream.","every friday, my friends and i eat ice cream.","Every Friday my friends and I eats ice cream"]]];
+["Which sentence has the RIGHT capital letters and full stop?",["Every Friday, Sara rides her bike.","every friday, sara rides her bike","Every friday Sara rides her bike."]],["Which sentence is written correctly?",["My friends and I eat ice cream.","my friends and i eat ice cream.","My friends and I eat ice cream"]],["We read many quiet storybooks at ___.",["the library","the swimming pool","the toy shop"]],["Which sentence is correct?",["Does she have a kite?","does she has a kite?","Does she has a kite?"]],["Which sentence asks a question correctly?",["Do you like ice cream?","Do you like ice cream.","do you like ice cream"]],["Which NAME needs a capital letter? Today, my friend sam plays.",["sam","friend","plays"]],["Which sentence is TRUE?",["A goldfish can swim.","A goldfish can fly.","A goldfish can climb trees."]],["Which sentence is correct?",["These are my new books.","This are my new books.","These is my new books."]],["I have big strong back legs and a pouch. I can hop. What am I?",["a kangaroo","a goldfish","an eagle"]],["BOSS: Which sentence is perfect?",["Every Friday, my friends and I eat ice cream.","every friday, my friends and i eat ice cream.","Every Friday my friends and I eats ice cream"]],
+["Tap the picture: CAT",["item_cat.png","item_princess.png","item_street.png"],1],["Tap the picture: CLAP",["item_clap.png","item_hands.png","item_feet.png"],1],["Tap the picture: DANCE",["item_dance.png","item_clap.png","item_cat.png"],1],["Tap the picture: FEET",["item_feet.png","item_hands.png","item_skates.png"],1],["Tap the picture: HANDS",["item_hands.png","item_clap.png","item_feet.png"],1],["Tap the picture: PRINCESS",["item_princess.png","item_cat.png","item_dance.png"],1],["Tap the picture: STREET",["item_street.png","item_trampoline.png","item_boardgame.png"],1]];
 INIT.quest=()=>{let i=0;const dots=()=>{$('#qd').innerHTML=QZ.map((_,j)=>`<i class="${j<i?'f':''}"></i>`).join('')};
  const sq=()=>{dots();DB.cur=(i/3|0)%2?'Rhaegar':'Thea';save();hud();$('#qs').textContent=ST[i/10|0]+'  \u2022  Turn: '+DB.cur;const [t,o,im]=QZ[i];$('#qt').textContent=t;speak(t,'n');
   $('#qo').innerHTML=sh(o.map((x,k)=>[x,k])).map(([x,k])=>`<button class="opt${!im&&o.some(x=>x.length>24)?' wd':''}" data-c="${k?0:1}">${im?pic(x):x}</button>`).join('')};
  $('#qo').onclick=e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;
   if(b.dataset.c=='1'){sfx('ok');b.classList.add('ok');$$('#qo .opt').forEach(x=>x.disabled=true);once('q'+i,10);
-   later(()=>{i++;if(i<30)sq();else{dots();$('#qt').textContent='You finished the quest!';$('#qo').innerHTML='';fin('quest')}},1500)}
+   later(()=>{i++;if(i<QZ.length)sq();else{dots();$('#qt').textContent='You finished the quest!';$('#qo').innerHTML='';fin('quest')}},1500)}
   else{sfx('no');b.classList.add('no');b.disabled=true}};
  sq()};
+/* ---------- JP1: Story Time Quiz (10 story illustrations) ---------- */
+const STY=[
+ ['story_1.jpg','Look at the picture! What do the two boys have?',['Two bikes and a ball','Two kites and drums','Two skates and books'],'The two boys have two bikes and a ball!'],
+ ['story_2.jpg','Look at the three children! What are they doing?',['They are roller skating.','They are swimming.','They are sleeping.'],'They are roller skating in the park!'],
+ ['story_3.jpg','Look at the boy! What is he flying?',['A red diamond kite','A yellow toy plane','A big blue ball'],'He is flying a red diamond kite!'],
+ ['story_4.jpg','Look at the two boys! What are they playing?',['They are playing football.','They are reading books.','They are eating cake.'],'They are playing football!'],
+ ['story_5.jpg','Look at the boy! Where is he walking?',['Up a sunny green hill','Inside the library','Under the blue pool'],'He is walking up a sunny green hill!'],
+ ['story_6.jpg','Look closely at the boy! What colour are his shoes?',['Blue and white','Pink and yellow','Red and black'],'His shoes are blue and white!'],
+ ['story_7.jpg','Look at the boy and girl! What are they doing?',['Reading picture books','Playing the drums','Riding new bikes'],'They are reading picture books!'],
+ ['story_8.jpg','Look at the family! What is Mum doing?',['She is clapping her hands.','She is playing the drums.','She is riding a bike.'],'Mum is clapping her hands!'],
+ ['story_9.jpg','Look at the picnic! What are the boys sharing?',['A yummy sandwich','A red toy car','A blue roller skate'],'They are sharing a yummy sandwich!'],
+ ['story_10.jpg','Look at the friends! What toys are on the grass?',['A skate, a ball, and a bike','Drums, a book, and a sandwich','A cat, a game, and a bed'],'There is a skate, a ball, and a bike!']
+];
+INIT.story=()=>{let i=0;const done=new Set();
+ const dots=()=>{$('#std').innerHTML=STY.map((_,j)=>`<i data-i="${j}" class="${done.has(j)?'f':''}${j==i?' c':''}"></i>`).join('')},
+  draw=()=>{const [im,q,o]=STY[i];DB.cur=i%2?'Rhaegar':'Thea';save();hud();dots();$('#sts').textContent='Story '+(i+1)+' / '+STY.length+'  \u2022  Turn: '+DB.cur;
+   $('#stpic').innerHTML=pic(im);$('#stq').textContent=q;$('#stfb').textContent='Tap the best answer!';
+   $('#sto').innerHTML=sh(o.map((x,k)=>[x,k])).map(([x,k])=>`<button class="opt" data-c="${k?0:1}">${x}</button>`).join('');speak(q,'n')};
+ $('#std').onclick=e=>{const d=e.target.closest('i');if(!d)return;i=+d.dataset.i;draw()};
+ $('#stpic').onclick=$('#stlr').onclick=()=>speak(STY[i][1],'n');
+ $('#sto').onclick=e=>{const b=e.target.closest('.opt');if(!b||b.disabled)return;
+  if(b.dataset.c=='1'){sfx('ok');b.classList.add('ok');$$('#sto .opt').forEach(x=>x.disabled=true);done.add(i);dots();once('st'+i,10);$('#stfb').textContent=STY[i][3];speak(STY[i][3],'n');
+   later(()=>{if(done.size>=STY.length){$('#stfb').textContent='Amazing storyteller!';fin('story')}else{i=(i+1)%STY.length;draw()}},2100)}
+  else{sfx('no');b.classList.add('no');b.disabled=true;wob(b);$('#stfb').textContent='Look at the picture and try again!'}};
+ draw()};
 /* ---------- JP1: Speak & Sentence Builder ---------- */
 const ic=x=>'<svg viewBox="0 0 100 100">'+x+'</svg>',
 IC=['<rect x="52" y="8" width="40" height="34" rx="5" fill="#fff" stroke="#e63946" stroke-width="4"/><path d="M52 20h40" stroke="#e63946" stroke-width="4"/><circle cx="26" cy="70" r="17" fill="none" stroke="#1b2a41" stroke-width="5"/><circle cx="72" cy="70" r="17" fill="none" stroke="#1b2a41" stroke-width="5"/><path d="M26 70l16-26h20l10 26M42 44l8 26" fill="none" stroke="#e76f51" stroke-width="5"/>',
