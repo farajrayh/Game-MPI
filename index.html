@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>EOS 1 Arena - Grade 1 English Review (Units 3 &amp; 4)</title>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no"><title>EOS 1 Arena - Grade 1 English Review (Units 3 &amp; 4)</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpolygon points='50,5 63,36 96,36 69,56 79,89 50,69 21,89 31,56 4,36 37,36' fill='%23ffc400'/%3E%3C/svg%3E">
 <style>
 *{box-sizing:border-box;margin:0;padding:0;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
 html,body{width:100dvw;height:100dvh;background:#000;overflow:hidden;font:700 24px "Trebuchet MS",Arial,sans-serif}
@@ -13,8 +13,8 @@ button.dn::after{content:"";display:inline-block;width:14px;height:14px;margin-l
 button.ok{background:#2a9d8f!important;color:#fff}button.no{background:#e63946!important;color:#fff;box-shadow:none}
 u{text-decoration:none;color:#1d7fd1;font-weight:900}
 .v{inset:0;display:none}.v.on{display:block}
-.pk{background:url(./assets/bg_park.jpg) center/cover,linear-gradient(#bfe9ff,#b9e8a8)}
-.gm{background:url(./assets/bg_grammar.jpg) center/cover,linear-gradient(#ffe8c2,#ffd1a1)}
+.pk{background:url(./bg_park.jpg) center/cover,linear-gradient(#bfe9ff,#b9e8a8)}
+.gm{background:url(./bg_grammar.jpg) center/cover,linear-gradient(#ffe8c2,#ffd1a1)}
 .ph{display:flex;align-items:center;justify-content:center;text-align:center;background:#fff;border:4px dashed #f4a261;border-radius:14px;width:100%;height:100%;color:#7a5c2e}
 .bar2{background:#fffe;border-radius:12px;padding:6px 24px;text-align:center}
 .card{position:relative;width:200px;height:200px;background:#fff;border-radius:18px;border:5px solid #ffb703;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer}
@@ -70,8 +70,8 @@ u{text-decoration:none;color:#1d7fd1;font-weight:900}
 #dvp{left:840px;top:120px;width:720px;height:740px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
 .dev{width:400px;height:400px;flex:none;border-radius:50%;object-fit:cover;border:12px solid #ffc300;box-shadow:0 0 0 8px #0b7a5a,0 0 50px 18px #ffc300aa;background:#fff}
 #dvp h2{font-size:44px;margin-top:28px}#dvp p{font-size:34px;color:#0b7a5a}
-#cv{inset:0;z-index:100;background:linear-gradient(#0005,#0009),url(./assets/cover.jpg) center/cover,#1b2a41;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;text-shadow:0 3px 10px #000}
-#cv h1{font-size:80px}#cv h2{font-size:112px;color:#ffd23f}#cv p{font-size:48px;margin-top:30px;animation:tw 1.6s infinite}
+#cv{inset:0;z-index:100;background:linear-gradient(#0005,#0009),url(./cover.jpg) center/cover,#1b2a41;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;text-align:center;text-shadow:0 3px 10px #000}
+#cv h1{font-size:80px}#cv h2{font-size:112px;color:#ffd23f}#cv p{font-size:40px;padding:0 60px;margin-top:30px;animation:pu 1.6s infinite}
 /* v11: speaking, webcam arena, settings */
 #hud button#st{display:flex;align-items:center;gap:8px}
 .pn{display:flex;align-items:center;gap:10px;background:#fffe;border-radius:14px;padding:4px 18px;font-size:26px}.pn b{color:#1d7fd1}.pn select{font-size:24px;width:auto;padding:2px 10px;box-shadow:none;background:#e8f4ff}
@@ -129,7 +129,7 @@ u{text-decoration:none;color:#1d7fd1;font-weight:900}
 
 <section class="v pk" id="v_quest"><div class="bar2" id="qs"></div><div id="qd"></div><div id="qt"></div><div id="qo"></div></section>
 
-<section class="v pk" id="v_hall"><div id="lb"></div><button id="rs">Teacher: Reset All Stars</button><div id="dvp"><img class="dev" src="./assets/dev_profile.jpeg" alt="dev_profile.jpeg" onerror="ph(this)"><h2>Faraj Rizki Rayhanabil, S.Pd.</h2><p>Sekolah Cibubur Indonesia</p></div></section>
+<section class="v pk" id="v_hall"><div id="lb"></div><button id="rs">Teacher: Reset All Stars</button><div id="dvp"><img class="dev" src="./dev_profile.jpeg" alt="dev_profile.jpeg" onerror="ph(this)"><h2>Faraj Rizki Rayhanabil, S.Pd.</h2><p>Sekolah Cibubur Indonesia</p></div></section>
 
 <section class="v pk" id="v_speak"><div class="bar2" id="spt"></div><div id="spi"></div><div id="sl"></div><div id="sp"></div><div class="bar2" id="sm"></div><div id="sbt" hidden><button id="mic" class="lm">🎤 Hold / Tap to Speak</button><button id="tck">⭐ Teacher Check (+10)</button></div><button id="spn" hidden>Next Sentence</button></section>
 <section class="v gm" id="v_duel"><div id="dh"><span class="bar2" id="dr"></span><span class="bar2" id="dc"></span></div><div id="tug"><i id="tl"></i><i id="tr"></i></div><b id="ts0"></b><b id="ts1"></b><div class="bar2" id="dp"></div><button class="lm" id="drp">🔊 Replay Audio</button><div class="bar2" id="dm"></div><div id="da"></div><button class="bzb" id="bz0">🔔 THEA BUZZ!<small>key A</small></button><button class="bzb" id="bz1">🔔 RHAEGAR BUZZ!<small>key L</small></button></section>
@@ -153,7 +153,7 @@ let sfxV=.8,stops=[],AC,cur=null,bgm=null;const bad=new Set(),PT={n:1,b1:1.35,b2
 const ac=()=>{try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();AC.state=='suspended'&&AC.resume()}catch(e){}return AC};
 function tone(f,d,t,s,v){try{const c=ac(),o=c.createOscillator(),g=c.createGain(),T=c.currentTime+(s||0);o.type=t||'sine';o.frequency.value=f;g.gain.setValueAtTime((v||.25)*sfxV+.0001,T);g.gain.exponentialRampToValueAtTime(.001,T+d);o.connect(g);g.connect(c.destination);o.start(T);o.stop(T+d)}catch(e){}}
 const SY={ok:()=>[784,988,1319].forEach((f,i)=>tone(f,.25,'sine',i*.1)),no:()=>tone(160,.3,'sawtooth',0,.1),win:()=>[523,659,784,1047,1319,1568].forEach((f,i)=>tone(f,.3,'triangle',i*.12))};
-function play(f,fb,v,end){if(!f||bad.has(f)){fb&&fb();return null}let once=0;const go=()=>{if(!once){once=1;bad.add(f);fb&&fb()}},a=new Audio('./assets/'+f);a.volume=v;a.onerror=go;if(end)a.onended=end;a.play().catch(e=>{if(e.name=='NotSupportedError')go()});return a}
+function play(f,fb,v,end){if(!f||bad.has(f)){fb&&fb();return null}let once=0;const go=()=>{if(!once){once=1;bad.add(f);fb&&fb()}},a=new Audio('./'+f);a.volume=v;a.onerror=go;if(end)a.onended=end;a.play().catch(e=>{if(e.name=='NotSupportedError')go()});return a}
 const sfx=n=>play('',SY[n],sfxV);
 /* TTS: keep the utterance referenced globally (no garbage collection), cancel first, "___" becomes a pause */
 function tts(t,v,cb){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t.replace(/_+/g,'...'));u.lang='en-GB';u.rate=.9;u.pitch=PT[v||'n'];u.volume=sfxV;
@@ -162,7 +162,7 @@ function tts(t,v,cb){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtt
 function stopA(){window._activeUtterance=null;try{speechSynthesis.cancel()}catch(e){}if(cur){cur.onended=null;cur.pause();cur=null}}
 function speak(t,v,f,cb){stopA();f=f||'';cur=play(f,()=>tts(t,v,cb),sfxV,cb)}
 /* ---------- helpers ---------- */
-const pic=(n,c)=>`<img src="./assets/${n}" alt="${n}" class="${c||''}" draggable="false" onerror="ph(this)">`;
+const pic=(n,c)=>`<img src="./${n}" alt="${n}" class="${c||''}" draggable="false" onerror="ph(this)">`;
 function ph(i){const s=document.createElement('span');s.className='ph '+i.className;s.textContent=i.alt.replace(/^item_|\.\w+$/g,'').replace(/_/g,' ');i.replaceWith(s)}
 const wob=e=>{e.classList.remove('wob');void e.offsetWidth;e.classList.add('wob')};
 const later=(f,ms)=>{const t=setTimeout(f,ms);stops.push(()=>clearTimeout(t))};
@@ -355,7 +355,7 @@ const DQ=[[0,"I have big strong back legs and a pouch. I can hop very high. What
 [0,"We read many storybooks here. Where are we?",['the library','the swimming pool','the supermarket']],[1,"Which sentence is correct?",['My friends and I eat ice cream.','my friends and i eat ice cream.','My friends and I eats ice cream.']],[2,"An elephant can fly in the clouds.",'False'],[0,"I am very fast. I run across the grass. What animal am I?",['a cheetah','a tortoise','a goldfish']],
 [1,"Which sentence is correct?",['Does your brother have a kite?','Does your brother has a kite?','Do your brother have a kite?']],[2,"Use DOES with he, she and it.",'True'],[0,"Mum buys milk, fruit and bread here. Where is she?",['the supermarket','the museum','the classroom']],[1,"Which sentence is correct?",['These are my new blue skates.','This are my new blue skates.','These is my new blue skates.']],
 [2,"Use HAVE with he, she and it.",'False'],[0,"I live in water. I can swim but I cannot walk. What am I?",['a goldfish','a rabbit','a kangaroo']],[1,"Which sentence is correct?",['The children are swimming.','The children is swimming.','The children are swimmings.']],[2,"THESE ARE is for one thing.",'False']];
-INIT.duel=()=>{let q=0,ph=0,ap=0,sc=[0,0],tried=[],tm,cor;const NM=['Thea','Rhaegar'],CT=['\U0001F3A7 Listen & Guess','\U0001F50D Spot the Fix','\u26A1 True or False'],
+INIT.duel=()=>{let q=0,ph=0,ap=0,sc=[0,0],tried=[],tm,cor;const NM=['Thea','Rhaegar'],CT=['\u{1F3A7} Listen & Guess','\u{1F50D} Spot the Fix','\u26A1 True or False'],
   say=m=>{$('#dm').textContent=m},clr=()=>clearTimeout(tm),sp=()=>(DQ[q][0]==2?'True or false? ':'')+DQ[q][1],
   tug=()=>{const a=Math.max(8,Math.min(92,50+(sc[0]-sc[1])*6));$('#tl').style.width=a+'%';$('#tr').style.width=(100-a)+'%';$('#ts0').textContent='Thea '+sc[0];$('#ts1').textContent=sc[1]+' Rhaegar'},
   go=()=>{const [c,t,o]=DQ[q];ph=0;tried=[];clr();cor=c==2?o:o[0];$('#da').innerHTML='';$('#dr').textContent='Round '+(q+1)+' / 16';$('#dc').textContent=CT[c];$('#dp').textContent=t;
@@ -394,6 +394,6 @@ $('#mm').onclick=()=>{CFG.mm=CFG.mm?0:1;cfgApply();cfgSave()};
 $('#st').onclick=()=>{$('#stm').hidden=false};$('#stc').onclick=()=>{$('#stm').hidden=true};$('#stm').onpointerdown=e=>{if(e.target.id=='stm')$('#stm').hidden=true};
 cfgApply();
 /* ---------- start ---------- */
-$('#cv').onpointerdown=()=>{ac();$('#cv').remove();try{bgm=new Audio('./assets/music.mp3');bgm.loop=true;bgm.volume=CFG.mv;bgm.muted=!!CFG.mm;bgm.play().catch(()=>{})}catch(e){}show('sort')};
+$('#cv').onpointerdown=()=>{ac();$('#cv').remove();try{bgm=new Audio('./music.mp3');bgm.loop=true;bgm.volume=CFG.mv;bgm.muted=!!CFG.mm;bgm.play().catch(()=>{})}catch(e){}show('sort')};
 hud();
 </script></body></html>
